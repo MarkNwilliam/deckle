@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#2F5D52"/>
-      <stop offset="100%" style="stop-color:#1B3D35"/>
-    </linearGradient>
-    <linearGradient id="br" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#D2A24C"/>
-      <stop offset="100%" style="stop-color:#B8873A"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
-  <path d="M16,7 C13,7 8,8 6,9 L6,23 C8,22 13,21 16,21 Z" fill="#F3F0E8"/>
-  <path d="M16,7 C19,7 24,8 26,9 L26,23 C24,22 19,21 16,21 Z" fill="#FFF"/>
-  <line x1="16" y1="7" x2="16" y2="21" stroke="#D2CCC0" stroke-width="0.5"/>
-  <text x="16" y="16" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="url(#br)" text-anchor="middle" dominant-baseline="central">D</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><defs><linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#2f5d52"/><stop offset="100%" style="stop-color:#1b3d35"/></linearGradient><linearGradient id="br" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#d2a24c"/><stop offset="100%" style="stop-color:#b8873a"/></linearGradient></defs><rect width="32" height="32" fill="url(#bg)" rx="7"/><path fill="#F3F0E8" d="M16,7 C13,7 8,8 6,9 L6,23 C8,22 13,21 16,21 Z"/><path fill="#FFF" d="M16,7 C19,7 24,8 26,9 L26,23 C24,22 19,21 16,21 Z"/><line x1="16" x2="16" y1="7" y2="21" stroke="#D2CCC0" stroke-width=".5"/><text x="16" y="16" fill="url(#br)" dominant-baseline="central" font-family="Georgia,serif" font-size="10" font-weight="bold" text-anchor="middle">D</text></svg>

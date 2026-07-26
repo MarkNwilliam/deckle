@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F5D52"/>
+      <stop offset="100%" style="stop-color:#1B3D35"/>
+    </linearGradient>
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FBF9F4"/>
+      <stop offset="100%" style="stop-color:#F3F0E8"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2A24C"/>
+      <stop offset="50%" style="stop-color:#B8873A"/>
+      <stop offset="100%" style="stop-color:#9A6F2A"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <filter id="innerShadow">
+      <feOffset dx="0" dy="2"/>
+      <feGaussianBlur stdDeviation="3"/>
+      <feComposite operator="out" in="SourceGraphic"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.15"/></feComponentTransfer>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+    <!-- Deckle edge clip path - rough torn paper edge -->
+    <clipPath id="deckleEdge">
+      <path d="M0,0 
+        L512,0 
+        L512,440 
+        C508,438 510,445 506,443 
+        C502,441 504,448 500,446 
+        C496,444 498,451 494,449 
+        C490,447 492,454 488,452 
+        C484,450 486,457 482,455 
+        C478,453 480,460 476,458 
+        C472,456 474,463 470,461 
+        C466,459 468,466 464,464 
+        C460,462 462,469 458,467 
+        C454,465 456,472 452,470 
+        C448,468 450,475 446,473 
+        C442,471 444,478 440,476 
+        C436,474 438,481 434,479 
+        C430,477 432,484 428,482 
+        C424,480 426,487 422,485 
+        C418,483 420,490 416,488 
+        C412,486 414,493 410,491 
+        C406,489 408,496 404,494 
+        C400,492 402,499 398,497 
+        C394,495 396,502 392,500 
+        C388,498 390,505 386,503 
+        C382,501 384,508 380,506 
+        C376,504 378,511 374,509 
+        C370,507 372,514 368,512 
+        L0,512 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background circle with deckle-edge feel -->
+  <circle cx="256" cy="256" r="248" fill="url(#bgGrad)" filter="url(#shadow)"/>
+
+  <!-- Subtle texture ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="#1B3D35" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Open book shape - left page -->
+  <path d="M256,140 
+    C220,140 160,148 130,160 
+    L130,370 
+    C160,358 220,350 256,350 
+    Z" 
+    fill="url(#pageGrad)" filter="url(#innerShadow)"/>
+
+  <!-- Open book shape - right page -->
+  <path d="M256,140 
+    C292,140 352,148 382,160 
+    L382,370 
+    C352,358 292,350 256,350 
+    Z" 
+    fill="#FFFFFF" filter="url(#innerShadow)"/>
+
+  <!-- Book spine shadow -->
+  <path d="M256,140 L256,350" stroke="#D2CCC0" stroke-width="2" opacity="0.5"/>
+
+  <!-- Left page lines (text placeholder) -->
+  <g opacity="0.12" stroke="#2F5D52" stroke-width="1.5" stroke-linecap="round">
+    <line x1="152" y1="195" x2="238" y2="195"/>
+    <line x1="152" y1="215" x2="235" y2="215"/>
+    <line x1="152" y1="235" x2="230" y2="235"/>
+    <line x1="152" y1="255" x2="238" y2="255"/>
+    <line x1="152" y1="275" x2="225" y2="275"/>
+    <line x1="152" y1="295" x2="232" y2="295"/>
+    <line x1="152" y1="315" x2="220" y2="315"/>
+    <line x1="152" y1="335" x2="236" y2="335"/>
+  </g>
+
+  <!-- Right page lines (text placeholder) -->
+  <g opacity="0.12" stroke="#2F5D52" stroke-width="1.5" stroke-linecap="round">
+    <line x1="274" y1="195" x2="360" y2="195"/>
+    <line x1="274" y1="215" x2="357" y2="215"/>
+    <line x1="274" y1="235" x2="352" y2="235"/>
+    <line x1="274" y1="255" x2="360" y2="255"/>
+    <line x1="274" y1="275" x2="347" y2="275"/>
+    <line x1="274" y1="295" x2="354" y2="295"/>
+    <line x1="274" y1="315" x2="342" y2="315"/>
+    <line x1="274" y1="335" x2="358" y2="335"/>
+  </g>
+
+  <!-- Brass "D" letter on the book -->
+  <text x="256" y="280" 
+    font-family="Georgia, 'Times New Roman', serif" 
+    font-size="120" 
+    font-weight="bold"
+    fill="url(#brassGrad)" 
+    text-anchor="middle" 
+    dominant-baseline="central"
+    letter-spacing="-2">D</text>
+
+  <!-- Small deckle-edge page curl bottom-right -->
+  <path d="M382,360 
+    C382,370 378,380 370,386 
+    L382,370 Z" 
+    fill="#E8E3D8" opacity="0.6"/>
+
+  <!-- Brass accent line under book -->
+  <line x1="180" y1="395" x2="332" y2="395" 
+    stroke="url(#brassGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- "DECKLE" text below -->
+  <text x="256" y="435" 
+    font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" 
+    font-size="38" 
+    font-weight="700"
+    fill="#FBF9F4" 
+    text-anchor="middle" 
+    letter-spacing="8">DECKLE</text>
+
+  <!-- Tagline -->
+  <text x="256" y="465" 
+    font-family="'IBM Plex Sans', 'Helvetica Neue', sans-serif" 
+    font-size="14" 
+    font-weight="400"
+    fill="#A69C8C" 
+    text-anchor="middle" 
+    letter-spacing="3">PDF TOOLKIT</text>
+
+  <!-- Small decorative dots (bookish feel) -->
+  <circle cx="200" cy="405" r="1.5" fill="#B8873A" opacity="0.6"/>
+  <circle cx="256" cy="405" r="1.5" fill="#B8873A" opacity="0.6"/>
+  <circle cx="312" cy="405" r="1.5" fill="#B8873A" opacity="0.6"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2A24C"/>
+      <stop offset="50%" style="stop-color:#B8873A"/>
+      <stop offset="100%" style="stop-color:#9A6F2A"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F5D52"/>
+      <stop offset="100%" style="stop-color:#1B3D35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mini book icon -->
+  <g transform="translate(140, 30) scale(0.35)">
+    <path d="M256,100 C210,100 130,112 100,128 L100,360 C130,348 210,336 256,336 Z" fill="#F3F0E8" stroke="#2F5D52" stroke-width="2"/>
+    <path d="M256,100 C302,100 382,112 412,128 L412,360 C382,348 302,336 256,336 Z" fill="#FFFFFF" stroke="#2F5D52" stroke-width="2"/>
+    <line x1="256" y1="100" x2="256" y2="336" stroke="#2F5D52" stroke-width="1.5"/>
+    <text x="256" y="250" font-family="Georgia, serif" font-size="130" font-weight="bold" fill="url(#brass)" text-anchor="middle" dominant-baseline="central">D</text>
+  </g>
+
+  <!-- DECKLE -->
+  <text x="310" y="105" 
+    font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" 
+    font-size="64" 
+    font-weight="700"
+    fill="url(#green)" 
+    letter-spacing="6">DECKLE</text>
+
+  <!-- Brass accent line -->
+  <line x1="310" y1="125" x2="520" y2="125" stroke="url(#brass)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tagline -->
+  <text x="310" y="150" 
+    font-family="'IBM Plex Sans', 'Helvetica Neue', sans-serif" 
+    font-size="16" 
+    fill="#6E6559" 
+    letter-spacing="4">PDF TOOLKIT</text>
+</svg>
